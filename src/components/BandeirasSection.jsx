@@ -43,7 +43,7 @@ export const BandeirasSection = () => {
   return (
     <section id="bandeiras" className="py-20 md:py-28 bg-white border-y border-slate-200/60 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#0B2545] text-[#FFD100] text-xs font-bold uppercase tracking-wider mb-3 shadow-xs">
@@ -66,11 +66,10 @@ export const BandeirasSection = () => {
               <button
                 key={b.nome}
                 onClick={() => setSelectedBrand(b.nome)}
-                className={`flex items-center gap-3 px-6 py-3.5 rounded-2xl font-bold text-sm transition-all duration-200 border cursor-pointer ${
-                  isSelected
-                    ? 'bg-[#0B2545] text-white border-[#0B2545] shadow-lg shadow-blue-950/15 scale-102'
-                    : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100 hover:text-[#0B2545]'
-                }`}
+                className={`flex items-center gap-3 px-6 py-3.5 rounded-2xl font-bold text-sm transition-all duration-200 border cursor-pointer ${isSelected
+                  ? 'bg-[#0B2545] text-white border-[#0B2545] shadow-lg shadow-blue-950/15 scale-102'
+                  : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100 hover:text-[#0B2545]'
+                  }`}
               >
                 <span>{b.nome}</span>
                 <span className={`text-xs px-2 py-0.5 rounded-md font-extrabold ${isSelected ? 'bg-[#FFD100] text-[#0B2545]' : 'bg-slate-200 text-slate-600'}`}>
@@ -92,7 +91,7 @@ export const BandeirasSection = () => {
             className={`rounded-3xl border ${currentConfig.borderColor} bg-gradient-to-b ${currentConfig.accentBg} p-6 sm:p-10 shadow-xl overflow-hidden`}
           >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              
+
               {/* Brand Overview, 4K Photo & Header */}
               <div className="lg:col-span-5 space-y-5">
                 {/* 4K Gas Station Photo with Company Logo Overlay */}
@@ -113,7 +112,7 @@ export const BandeirasSection = () => {
                     </span>
                   </div>
                 </div>
-                
+
                 <div>
                   <span className={`inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full border ${currentConfig.badgeClass} mb-2`}>
                     {currentBrandData.slogan}

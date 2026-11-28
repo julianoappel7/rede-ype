@@ -45,7 +45,7 @@
     {"@type": "GasStation", "name": "HP Comércio de Combustíveis", "brand": {"@type": "Brand", "name": "Petrobras"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.237655, "longitude": -45.901003}, "address": {"@type": "PostalAddress", "streetAddress": "Rua Sumatra, 315 - Jardim Paraíso", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12235-410", "addressCountry": "BR"}},
     {"@type": "GasStation", "name": "Auto Posto Vila Rossi", "brand": {"@type": "Brand", "name": "Petrobras"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.1672509, "longitude": -45.8929724}, "address": {"@type": "PostalAddress", "streetAddress": "Travessa Constantino Pintos, 44 - Vila Rossi", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12211-110", "addressCountry": "BR"}},
     {"@type": "GasStation", "name": "Auto Posto Vila Maria", "brand": {"@type": "Brand", "name": "Shell"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.1743473, "longitude": -45.8831385}, "address": {"@type": "PostalAddress", "streetAddress": "Av. Eng. Sebastião Gualberto, 700 - Vila Maria", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12209-320", "addressCountry": "BR"}},
-    {"@type": "GasStation", "name": "Auto Posto da Gruta", "brand": {"@type": "Brand", "name": "Ipiranga"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.2339898, "longitude": -45.9166104}, "address": {"@type": "PostalAddress", "streetAddress": "Av. Dep. Benedito Matarazzo, 4229 - Jardim das Indústrias", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12246-840", "addressCountry": "BR"}},
+    {"@type": "GasStation", "name": "Auto Posto da Gruta", "brand": {"@type": "Brand", "name": "Ipiranga"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "image": "img/postos/gruta-1.jpg", "geo": {"@type": "GeoCoordinates", "latitude": -23.2339898, "longitude": -45.9166104}, "address": {"@type": "PostalAddress", "streetAddress": "Av. Dep. Benedito Matarazzo, 4229 - Jardim das Indústrias", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12246-840", "addressCountry": "BR"}},
     {"@type": "GasStation", "name": "Auto Posto Vila Tesouro", "brand": {"@type": "Brand", "name": "Shell"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.1714632, "longitude": -45.8418464}, "address": {"@type": "PostalAddress", "streetAddress": "Rua Professora Maria Siqueira Nathan, 117 - Vila Tesouro", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12221-521", "addressCountry": "BR"}},
     {"@type": "GasStation", "name": "Posto de Serviços Super Jet Ski", "brand": {"@type": "Brand", "name": "Petrobras"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.1764633, "longitude": -45.8291515}, "address": {"@type": "PostalAddress", "streetAddress": "Av. Pedro Friggi, 1001 - Jardim Morotama", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12223-430", "addressCountry": "BR"}},
     {"@type": "GasStation", "name": "Auto Posto Santa Inês", "brand": {"@type": "Brand", "name": "Petrobras"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.170985, "longitude": -45.8004141}, "address": {"@type": "PostalAddress", "streetAddress": "Rua Rodolfo Mayer, 10 - Jardim Santa Inês II", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12248-181", "addressCountry": "BR"}},
@@ -653,35 +653,48 @@ p { margin: 0; }
 .posto-mais svg { width: 20px; height: 20px; }
 .posto:hover .posto-mais { background: var(--amarelo); color: var(--sobre-amarelo); transform: translate(2px, -2px); }
 
-/* Descrições, combustíveis, serviços e horário dentro de cada card de posto */
+/* Descrições, combustíveis, serviços e horário dentro de cada card de posto (Paleta Oficial da Logo: Amarelo #FFD000 e Preto #121315) */
 .posto-desc {
   font-size: 0.88rem; line-height: 1.45; color: var(--tinta); background: var(--bg);
   padding: 8px 11px; border-radius: 8px; border-left: 3px solid var(--amarelo); margin-top: 4px;
 }
 .posto-secao-rotulo {
-  font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
-  color: var(--cinza); margin-top: 8px; margin-bottom: 2px; display: block;
+  font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--cinza); margin-top: 10px; margin-bottom: 3px; display: block;
 }
-.posto-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 2px; }
+.posto-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
 .posto-tag {
-  display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; border-radius: 6px;
-  font-size: 0.78rem; font-weight: 600; line-height: 1.25; border: 1px solid var(--linha); background: var(--bg); color: var(--tinta);
+  display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px 4px 6px; border-radius: 8px;
+  font-size: 0.79rem; font-weight: 600; line-height: 1.25; border: 1px solid var(--linha); background: var(--bg); color: var(--tinta);
 }
-.posto-tag.ok { background: rgba(27, 122, 75, 0.10); border-color: rgba(27, 122, 75, 0.30); color: var(--sucesso); }
-.posto-tag.aditivada-shell { background: rgba(218, 41, 28, 0.10); border-color: rgba(218, 41, 28, 0.30); color: #B42318; font-weight: 700; }
-.posto-tag.aditivada-ipiranga { background: rgba(0, 67, 188, 0.10); border-color: rgba(0, 67, 188, 0.30); color: #0043BC; font-weight: 700; }
-.posto-tag.aditivada-petrobras { background: rgba(0, 133, 66, 0.12); border-color: rgba(0, 133, 66, 0.35); color: #006837; font-weight: 700; }
-.posto-tag.destaque-gruta { background: var(--amarelo-suave); border-color: var(--amarelo-escuro); color: var(--sobre-amarelo); font-weight: 700; }
-.posto-tag.nao { opacity: 0.62; color: var(--cinza); background: transparent; border-style: dashed; }
+.posto-tag svg.ico-detalhe { width: 18px; height: 18px; flex: none; }
+.posto-tag svg.ico-status { width: 14px; height: 14px; flex: none; margin-left: 1px; }
+.posto-tag.ok {
+  background: var(--papel); border-color: #D5D2C8; color: var(--tinta);
+  box-shadow: 0 1px 2px rgba(18, 19, 21, 0.04);
+}
+.posto-tag.aditivada-shell,
+.posto-tag.aditivada-ipiranga,
+.posto-tag.aditivada-petrobras {
+  background: #121315; border-color: #121315; color: #FFD000; font-weight: 700;
+}
+.posto-tag.destaque-gruta {
+  background: var(--amarelo); border-color: var(--amarelo-escuro); color: #121315; font-weight: 700;
+}
+.posto-tag.nao {
+  opacity: 0.58; color: var(--cinza); background: transparent; border-style: dashed;
+}
 .posto-horario {
-  display: flex; align-items: center; gap: 6px; margin-top: 8px; padding-top: 8px;
+  display: flex; align-items: center; gap: 7px; margin-top: 10px; padding-top: 9px;
   border-top: 1px dashed var(--linha); font-size: 0.82rem; font-weight: 600; color: var(--cinza);
 }
+.posto-horario svg.ico-detalhe { width: 18px; height: 18px; flex: none; }
 .posto-horario strong { color: var(--tinta); }
 .posto-horario .selo-24h {
-  background: var(--amarelo); color: var(--sobre-amarelo); font-weight: 800; font-size: 0.75rem;
-  padding: 2px 7px; border-radius: 999px; margin-left: auto;
+  background: #121315; color: #FFD000; border: 1px solid #FFD000; font-weight: 800; font-size: 0.73rem;
+  padding: 2px 8px; border-radius: 999px; margin-left: auto; letter-spacing: 0.03em;
 }
+.chip svg.ico-chip { width: 19px; height: 19px; flex: none; vertical-align: -4px; margin-right: 6px; }
 
 /* Barra de contagem + selo Postos em Cards Detalhados */
 .barra-contagem {
@@ -805,7 +818,7 @@ html:has(.detalhe[open]) { overflow: hidden; }
 .galeria-trilho::-webkit-scrollbar { display: none; }
 .galeria-trilho figure { flex: 0 0 auto; margin: 0; scroll-snap-align: start; display: grid; gap: 6px; }
 .galeria-trilho a { display: block; border-radius: 12px; overflow: hidden; }
-.galeria-trilho img { display: block; height: clamp(220px, 34vh, 320px); width: auto; aspect-ratio: 3 / 4; object-fit: cover; transition: transform .3s; }
+.galeria-trilho img { display: block; height: clamp(210px, 32vh, 300px); width: auto; max-width: min(440px, 80vw); object-fit: cover; transition: transform .3s; }
 .galeria-trilho a:hover img { transform: scale(1.03); }
 .galeria-trilho figcaption { font-size: 0.85rem; color: var(--cinza); }
 .galeria-seta {
@@ -1099,6 +1112,80 @@ html:has(.detalhe[open]) { overflow: hidden; }
   <symbol id="icone-telefone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="icone-copiar" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5 15V6a2 2 0 0 1 2-2h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="icone-cartao" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M7 15h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+
+  <!-- Símbolos técnicos detalhados dos serviços e combustíveis nas cores oficiais da logo (#FFD000 e #121315) -->
+  <symbol id="ico-bomba" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#121315"/>
+    <rect x="5.5" y="5" width="9" height="14" rx="1.5" fill="#FFD000"/>
+    <rect x="7" y="6.8" width="6" height="3.8" rx="0.8" fill="#121315"/>
+    <path d="M10 12.2c0 0-1.8 2-1.8 3.2a1.8 1.8 0 0 0 3.6 0c0-1.2-1.8-3.2-1.8-3.2z" fill="#121315"/>
+    <path d="M14.5 9.5h1.8a1.5 1.5 0 0 1 1.5 1.5v5.2a1.3 1.3 0 0 1-2.6 0" fill="none" stroke="#FFD000" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M16 9.5l2.2-2.2" fill="none" stroke="#FFD000" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="4.5" y="18.2" width="11" height="1.5" rx="0.7" fill="#FFD000"/>
+  </symbol>
+  <symbol id="ico-aditivada" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#FFD000" stroke="#121315" stroke-width="1.5"/>
+    <path d="M12 4.5c0 0-5.2 5.8-5.2 9.6a5.2 5.2 0 0 0 10.4 0C17.2 10.3 12 4.5 12 4.5z" fill="#121315"/>
+    <path d="M12.6 8.8l-2.8 4.2h2.3l-.7 3.8 3.2-4.4h-2.3l.3-3.6z" fill="#FFD000"/>
+  </symbol>
+  <symbol id="ico-diesel" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#121315"/>
+    <rect x="4.5" y="7.5" width="9.5" height="7.5" rx="1.5" fill="#FFD000"/>
+    <path d="M14 9.5h3.2l2.3 2.8V15H14V9.5z" fill="#FFD000"/>
+    <rect x="15" y="10.4" width="2.6" height="2" rx="0.4" fill="#121315"/>
+    <rect x="6" y="9.5" width="6.5" height="1.4" rx="0.5" fill="#121315"/>
+    <rect x="6" y="11.8" width="4.5" height="1.4" rx="0.5" fill="#121315"/>
+    <circle cx="7.8" cy="16.2" r="2" fill="#121315" stroke="#FFD000" stroke-width="1.5"/>
+    <circle cx="16.8" cy="16.2" r="2" fill="#121315" stroke="#FFD000" stroke-width="1.5"/>
+  </symbol>
+  <symbol id="ico-troca-oleo" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#121315"/>
+    <path d="M5.5 12.5h7.8l3.5-3.2 1.2 1.1-3.2 4.8a1.8 1.8 0 0 1-1.5.8H6.5a1.5 1.5 0 0 1-1.5-1.5v-1a1 1 0 0 1 .5-1z" fill="#FFD000"/>
+    <path d="M5.5 12.5c-1.1 0-1.8.7-1.8 1.6s.7 1.6 1.8 1.6" fill="none" stroke="#FFD000" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="7.8" y="10.5" width="3.5" height="1.5" rx="0.5" fill="#FFD000"/>
+    <path d="M18.8 12.2c0 0-1.8 2.2-1.8 3.4a1.8 1.8 0 0 0 3.6 0c0-1.2-1.8-3.4-1.8-3.4z" fill="#FFD000"/>
+  </symbol>
+  <symbol id="ico-lavagem" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#121315"/>
+    <path d="M7.2 11.2l1.3-3.2h7l1.3 3.2 1.4.8v4.2h-1.5v1.3h-1.8v-1.3H9.1v1.3H7.3v-1.3H5.8V12l1.4-.8z" fill="#FFD000"/>
+    <path d="M8.8 9.2l-.7 2h7.8l-.7-2H8.8z" fill="#121315"/>
+    <circle cx="8" cy="13.6" r="1" fill="#121315"/>
+    <circle cx="16" cy="13.6" r="1" fill="#121315"/>
+    <path d="M12 4.5v2.2M8.5 5.2l1 1.8M15.5 5.2l-1 1.8" stroke="#FFD000" stroke-width="1.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ico-conveniencia" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#121315"/>
+    <path d="M5 10.2h14v8.3a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-8.3z" fill="#FFD000"/>
+    <path d="M4.5 6h15l1.2 3.5a1.8 1.8 0 0 1-3.4.5 1.8 1.8 0 0 1-3.5 0 1.8 1.8 0 0 1-3.6 0 1.8 1.8 0 0 1-3.5 0 1.8 1.8 0 0 1-3.4-.5L4.5 6z" fill="#FFD000" stroke="#121315" stroke-width="1.2"/>
+    <rect x="7" y="12.5" width="4.5" height="4" rx="0.6" fill="#121315"/>
+    <rect x="13" y="12.5" width="3.8" height="7" rx="0.5" fill="#121315"/>
+  </symbol>
+  <symbol id="ico-calibrador" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#121315"/>
+    <circle cx="12" cy="12" r="6.8" fill="#FFD000"/>
+    <circle cx="12" cy="12" r="4.5" fill="#121315"/>
+    <path d="M12 12l2.4-2.4" stroke="#FFD000" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="12" cy="12" r="1.2" fill="#FFD000"/>
+    <path d="M12 6.2v1.2M6.2 12h1.2M17.8 12h-1.2" stroke="#121315" stroke-width="1.3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="ico-relogio" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#121315"/>
+    <circle cx="12" cy="12" r="6.8" fill="none" stroke="#FFD000" stroke-width="1.8"/>
+    <path d="M12 8.2V12l2.8 1.8" fill="none" stroke="#FFD000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="12" cy="12" r="1.1" fill="#FFD000"/>
+  </symbol>
+  <symbol id="ico-check" viewBox="0 0 20 20">
+    <circle cx="10" cy="10" r="9" fill="#121315" stroke="#FFD000" stroke-width="1.6"/>
+    <path d="M6.2 10.3l2.4 2.5 5.2-5.4" fill="none" stroke="#FFD000" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ico-check-invertido" viewBox="0 0 20 20">
+    <circle cx="10" cy="10" r="9" fill="#FFD000" stroke="#121315" stroke-width="1.6"/>
+    <path d="M6.2 10.3l2.4 2.5 5.2-5.4" fill="none" stroke="#121315" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="ico-indisponivel" viewBox="0 0 20 20">
+    <circle cx="10" cy="10" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.55"/>
+    <path d="M6.8 6.8l6.4 6.4M13.2 6.8l-6.4 6.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity="0.65"/>
+  </symbol>
 </svg>
 
 <header class="topo">
@@ -1217,15 +1304,15 @@ html:has(.detalhe[open]) { overflow: hidden; }
         <div class="chips" role="group" aria-label="Conferir Serviços e Combustíveis no Posto">
           <span class="chips-grupo">Conferir o que tem no posto (Serviços e Combustíveis)</span>
           <button class="chip" type="button" data-servico="todos" aria-pressed="true">Todos (15)</button>
-          <button class="chip" type="button" data-servico="troca-oleo" aria-pressed="false">🛢️ Troca de Óleo</button>
-          <button class="chip" type="button" data-servico="lavagem" aria-pressed="false">🚗 Lavagem (Terceirizada)</button>
-          <button class="chip" type="button" data-servico="conveniencia" aria-pressed="false">🏪 Conveniência (Gruta)</button>
-          <button class="chip" type="button" data-servico="calibrador" aria-pressed="false">🛞 Calibrador de Pneu</button>
-          <button class="chip" type="button" data-servico="diesel" aria-pressed="false">🚛 Diesel S10 e S500</button>
-          <button class="chip" type="button" data-servico="v-power" aria-pressed="false">⚡ Shell V-Power</button>
-          <button class="chip" type="button" data-servico="ipmax" aria-pressed="false">⚡ Ipiranga Ipmax</button>
-          <button class="chip" type="button" data-servico="grid" aria-pressed="false">⚡ Petrobras Grid</button>
-          <button class="chip" type="button" data-servico="24h" aria-pressed="false">🕒 Atendimento 24h</button>
+          <button class="chip" type="button" data-servico="troca-oleo" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-troca-oleo"/></svg>Troca de Óleo</button>
+          <button class="chip" type="button" data-servico="lavagem" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-lavagem"/></svg>Lavagem (Terceirizada)</button>
+          <button class="chip" type="button" data-servico="conveniencia" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-conveniencia"/></svg>Conveniência (Gruta)</button>
+          <button class="chip" type="button" data-servico="calibrador" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-calibrador"/></svg>Calibrador de Pneu</button>
+          <button class="chip" type="button" data-servico="diesel" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-diesel"/></svg>Diesel S10 e S500</button>
+          <button class="chip" type="button" data-servico="v-power" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-aditivada"/></svg>Shell V-Power</button>
+          <button class="chip" type="button" data-servico="ipmax" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-aditivada"/></svg>Ipiranga Ipmax</button>
+          <button class="chip" type="button" data-servico="grid" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-aditivada"/></svg>Petrobras Grid</button>
+          <button class="chip" type="button" data-servico="24h" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-relogio"/></svg>Atendimento 24h</button>
         </div>
 
         <div class="filtros-linha">
@@ -1313,7 +1400,8 @@ html:has(.detalhe[open]) { overflow: hidden; }
         <li class="posto" data-zona="oeste" data-bandeira="ipiranga" data-lat="-23.2339898" data-lng="-45.9166104" data-q="Av. Dep. Benedito Matarazzo, 4229, Jardim das Indústrias, São José dos Campos - SP, 12246-840"
             data-aditivada="Ipmax" data-conveniencia="sim" data-lavagem="nao" data-troca-oleo="sim" data-calibrador="sim" data-diesel="S10 e S500" data-24h="nao"
             data-horario="Seg a Sáb 06h00 às 22h00 | Dom 06h00 às 19h00"
-            data-descricao="Posto modelo da Gruta com Loja de Conveniência exclusiva, bandeira Ipiranga (Gasolina Comum e Ipmax), Diesel S10 e S500, Troca de Óleo e Calibrador de Pneu.">
+            data-descricao="Posto modelo da Gruta com Loja de Conveniência exclusiva, bandeira Ipiranga (Gasolina Comum e Ipmax), Diesel S10 e S500, Troca de Óleo e Calibrador de Pneu."
+            data-fotos="img/postos/gruta-1.jpg|Cobertura Ipiranga, pista e conveniência ampm|img/postos/gruta-2.jpg|Troca de Óleo e Loja de Conveniência ampm|img/postos/gruta-3.jpg|Pátio amplo e área comercial do Auto Posto da Gruta|img/postos/gruta-4.jpg|Pista de abastecimento e conveniência ao fundo|img/postos/gruta-5.jpg|Pátio amplo calçado e bombas de abastecimento|img/postos/gruta-6.jpg|Acesso interno para frotas e box de Troca de Óleo|img/postos/gruta-7.jpg|Entrada pela Av. Dep. Benedito Matarazzo|img/postos/gruta-8.jpg|Vista panorâmica da chegada ao Auto Posto da Gruta">
           <div class="posto-topo"><svg class="bandeira" role="img" aria-label="Bandeira Ipiranga"><title>Ipiranga</title><use href="#logo-ipiranga"/></svg><span class="zona">Zona Oeste<small>São José dos Campos</small></span></div>
           <h3>Auto Posto da Gruta</h3>
           <p class="endereco">Av. Dep. Benedito Matarazzo, 4229 – Jd. das Indústrias</p>
@@ -1907,23 +1995,28 @@ html:has(.detalhe[open]) { overflow: hidden; }
     var eh24h = li.dataset['24h'] === 'sim';
     var desc = li.dataset.descricao || '';
 
+    var ico = function (id, cls) { return '<svg class="' + (cls || 'ico-detalhe') + '" aria-hidden="true"><use href="#' + id + '"/></svg>'; };
+    var seloOk = ico('ico-check', 'ico-status');
+    var seloOkInv = ico('ico-check-invertido', 'ico-status');
+    var seloNao = ico('ico-indisponivel', 'ico-status');
+
     var blocoDetalhes =
       (desc ? '<p class="posto-desc">' + desc + '</p>' : '') +
       '<span class="posto-secao-rotulo">Combustíveis disponíveis</span>' +
       '<div class="posto-tags">' +
-        '<span class="posto-tag ok">⛽ Gas. Comum ✔️</span>' +
-        '<span class="posto-tag ' + classeAdit + '">⚡ ' + aditivada + ' ✔️</span>' +
-        '<span class="posto-tag ok">🚛 Diesel S10 ✔️</span>' +
-        '<span class="posto-tag ok">🚛 Diesel S500 ✔️</span>' +
+        '<span class="posto-tag ok">' + ico('ico-bomba') + 'Gas. Comum' + seloOk + '</span>' +
+        '<span class="posto-tag ' + classeAdit + '">' + ico('ico-aditivada') + aditivada + seloOkInv + '</span>' +
+        '<span class="posto-tag ok">' + ico('ico-diesel') + 'Diesel S10' + seloOk + '</span>' +
+        '<span class="posto-tag ok">' + ico('ico-diesel') + 'Diesel S500' + seloOk + '</span>' +
       '</div>' +
       '<span class="posto-secao-rotulo">Serviços e conveniência no posto</span>' +
       '<div class="posto-tags">' +
-        (temOleo ? '<span class="posto-tag ok">🛢️ Troca de Óleo ✔️</span>' : '<span class="posto-tag nao">🛢️ Troca de Óleo ✖</span>') +
-        (temCalib ? '<span class="posto-tag ok">🛞 Calibrador ✔️</span>' : '<span class="posto-tag nao">🛞 Calibrador ✖</span>') +
-        (temLav ? '<span class="posto-tag ok">🚗 Lavagem (Terceirizada) ✔️</span>' : '<span class="posto-tag nao">🚗 Lavagem ✖</span>') +
-        (temConv ? '<span class="posto-tag destaque-gruta">🏪 Conveniência (Gruta) ✔️</span>' : '<span class="posto-tag nao">🏪 Conveniência ✖</span>') +
+        (temOleo ? '<span class="posto-tag ok">' + ico('ico-troca-oleo') + 'Troca de Óleo' + seloOk + '</span>' : '<span class="posto-tag nao">' + ico('ico-troca-oleo') + 'Troca de Óleo' + seloNao + '</span>') +
+        (temCalib ? '<span class="posto-tag ok">' + ico('ico-calibrador') + 'Calibrador' + seloOk + '</span>' : '<span class="posto-tag nao">' + ico('ico-calibrador') + 'Calibrador' + seloNao + '</span>') +
+        (temLav ? '<span class="posto-tag ok">' + ico('ico-lavagem') + 'Lavagem (Terceirizada)' + seloOk + '</span>' : '<span class="posto-tag nao">' + ico('ico-lavagem') + 'Lavagem' + seloNao + '</span>') +
+        (temConv ? '<span class="posto-tag destaque-gruta">' + ico('ico-conveniencia') + 'Conveniência (Gruta)' + seloOk + '</span>' : '<span class="posto-tag nao">' + ico('ico-conveniencia') + 'Conveniência' + seloNao + '</span>') +
       '</div>' +
-      '<div class="posto-horario">🕒 <span>Horário: <strong>' + horario + '</strong></span>' + (eh24h ? '<span class="selo-24h">24 HORAS</span>' : '') + '</div>';
+      '<div class="posto-horario">' + ico('ico-relogio') + '<span>Horário: <strong>' + horario + '</strong></span>' + (eh24h ? '<span class="selo-24h">24 HORAS</span>' : '') + '</div>';
 
     var rotasDiv = li.querySelector('.rotas');
     rotasDiv.insertAdjacentHTML('beforebegin', blocoDetalhes);
@@ -2012,18 +2105,22 @@ html:has(.detalhe[open]) { overflow: hidden; }
       var temOleoM = li.dataset.trocaOleo === 'sim';
       var temCalibM = li.dataset.calibrador === 'sim';
       var horM = li.dataset.horario || 'Seg a Sáb 06h00 às 22h00 | Dom 06h00 às 19h00';
+      var icoM = function (id) { return '<svg style="width:20px;height:20px;flex:none;vertical-align:-4px;margin-right:7px" aria-hidden="true"><use href="#' + id + '"/></svg>'; };
+      var okM = '<svg class="ico-status" aria-hidden="true"><use href="#ico-check"/></svg>';
+      var okInvM = '<svg class="ico-status" aria-hidden="true"><use href="#ico-check-invertido"/></svg>';
+      var naoM = '<svg class="ico-status" aria-hidden="true"><use href="#ico-indisponivel"/></svg>';
       blocoServModal.innerHTML =
         (li.dataset.descricao ? '<p class="posto-desc" style="margin:0">' + li.dataset.descricao + '</p>' : '') +
-        '<div style="font-size:0.86rem;font-weight:700;color:var(--tinta)">🕒 Horário de funcionamento: <span style="font-weight:600;color:var(--cinza)">' + horM + '</span></div>' +
+        '<div style="display:flex;align-items:center;gap:6px;font-size:0.86rem;font-weight:700;color:var(--tinta)">' + icoM('ico-relogio') + 'Horário de funcionamento: <span style="font-weight:600;color:var(--cinza)">' + horM + '</span></div>' +
         '<div class="detalhe-servicos-grade">' +
-          '<div class="detalhe-item-card"><span>⛽ Gasolina Comum</span><span class="posto-tag ok">Disponível ✔️</span></div>' +
-          '<div class="detalhe-item-card"><span>⚡ Gasolina Aditivada</span><span class="posto-tag ok">' + aditM + ' ✔️</span></div>' +
-          '<div class="detalhe-item-card"><span>🚛 Diesel S10</span><span class="posto-tag ok">Disponível ✔️</span></div>' +
-          '<div class="detalhe-item-card"><span>🚛 Diesel S500</span><span class="posto-tag ok">Disponível ✔️</span></div>' +
-          '<div class="detalhe-item-card"><span>🛢️ Troca de Óleo</span>' + (temOleoM ? '<span class="posto-tag ok">Possui ✔️</span>' : '<span class="posto-tag nao">Não possui ✖</span>') + '</div>' +
-          '<div class="detalhe-item-card"><span>🛞 Calibrador de Pneu</span>' + (temCalibM ? '<span class="posto-tag ok">Possui ✔️</span>' : '<span class="posto-tag nao">Não possui ✖</span>') + '</div>' +
-          '<div class="detalhe-item-card"><span>🚗 Lavagem Terceirizada</span>' + (temLavM ? '<span class="posto-tag ok">Possui ✔️</span>' : '<span class="posto-tag nao">Não possui ✖</span>') + '</div>' +
-          '<div class="detalhe-item-card"><span>🏪 Loja de Conveniência</span>' + (temConvM ? '<span class="posto-tag destaque-gruta">Exclusivo Gruta ✔️</span>' : '<span class="posto-tag nao">Não possui ✖</span>') + '</div>' +
+          '<div class="detalhe-item-card"><span>' + icoM('ico-bomba') + 'Gasolina Comum</span><span class="posto-tag ok">Disponível' + okM + '</span></div>' +
+          '<div class="detalhe-item-card"><span>' + icoM('ico-aditivada') + 'Gasolina Aditivada</span><span class="posto-tag aditivada-ipiranga">' + aditM + okInvM + '</span></div>' +
+          '<div class="detalhe-item-card"><span>' + icoM('ico-diesel') + 'Diesel S10</span><span class="posto-tag ok">Disponível' + okM + '</span></div>' +
+          '<div class="detalhe-item-card"><span>' + icoM('ico-diesel') + 'Diesel S500</span><span class="posto-tag ok">Disponível' + okM + '</span></div>' +
+          '<div class="detalhe-item-card"><span>' + icoM('ico-troca-oleo') + 'Troca de Óleo</span>' + (temOleoM ? '<span class="posto-tag ok">Possui' + okM + '</span>' : '<span class="posto-tag nao">Não possui' + naoM + '</span>') + '</div>' +
+          '<div class="detalhe-item-card"><span>' + icoM('ico-calibrador') + 'Calibrador de Pneu</span>' + (temCalibM ? '<span class="posto-tag ok">Possui' + okM + '</span>' : '<span class="posto-tag nao">Não possui' + naoM + '</span>') + '</div>' +
+          '<div class="detalhe-item-card"><span>' + icoM('ico-lavagem') + 'Lavagem Terceirizada</span>' + (temLavM ? '<span class="posto-tag ok">Possui' + okM + '</span>' : '<span class="posto-tag nao">Não possui' + naoM + '</span>') + '</div>' +
+          '<div class="detalhe-item-card"><span>' + icoM('ico-conveniencia') + 'Loja de Conveniência</span>' + (temConvM ? '<span class="posto-tag destaque-gruta">Exclusivo Gruta' + okM + '</span>' : '<span class="posto-tag nao">Não possui' + naoM + '</span>') + '</div>' +
         '</div>';
     }
     var fotos = lerFotos(li);
