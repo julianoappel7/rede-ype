@@ -23,8 +23,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://julianoappel7.github.io/rede-ype/img/compartilhar.jpg">
 <link rel="icon" href="img/icones/icone-192.png" type="image/png">
-<link rel="preload" as="image" href="img/postos/putim-1-600.jpg" media="(max-width: 900px)" fetchpriority="high">
-<link rel="preload" as="image" href="img/postos/putim-1.jpg" media="(min-width: 901px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/postos/ipe-1.jpg" fetchpriority="high">
 <link rel="apple-touch-icon" href="img/icones/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1238,30 +1237,37 @@ html:has(.detalhe[open]) { overflow: hidden; }
         </div>
         <div id="perto-resultado" aria-live="polite"></div>
       </div>
-      <!-- Filme da abertura: fotos reais que se aproximam devagar e trocam sozinhas. Para outro posto, troque as fotos e o data-posto. -->
-      <div class="filme" id="filme" data-posto="posto-auto-posto-putim" role="region" aria-roledescription="carrossel" aria-label="Fotos do Auto Posto Putim">
+      <!-- Filme da abertura: fotos reais que se aproximam devagar e trocam sozinhas. -->
+      <div class="filme" id="filme" data-posto="posto-auto-posto-ipe" role="region" aria-roledescription="carrossel" aria-label="Fotos dos postos da Rede Ypê">
         <div class="filme-quadros">
-          <!-- Só a primeira foto entra no carregamento (é o maior elemento da tela); as outras chegam depois que a página abre. No celular vai a versão de 600 px, que fica sob a película escura. -->
-          <picture>
-            <source media="(max-width: 900px)" srcset="img/postos/putim-1-600.jpg">
-            <img class="filme-quadro ativo" src="img/postos/putim-1.jpg" alt="Cobertura e entrada do Auto Posto Putim" width="960" height="1280" fetchpriority="high">
-          </picture>
-          <img class="filme-quadro" data-src="img/postos/putim-2.jpg" alt="Pista de abastecimento do Auto Posto Putim" width="960" height="1280">
-          <img class="filme-quadro" data-src="img/postos/putim-3.jpg" alt="Pátio do Auto Posto Putim com espaço para caminhões" width="960" height="1280">
-          <img class="filme-quadro" data-src="img/postos/putim-4.jpg" alt="Auto Posto Putim visto da rua" width="960" height="1280">
-          <img class="filme-quadro" data-src="img/postos/putim-5.jpg" alt="Chegada ao Auto Posto Putim pelo cruzamento" width="960" height="1280">
+          <!-- Só a primeira foto entra no carregamento (é o maior elemento da tela); as outras chegam depois que a página abre. -->
+          <img class="filme-quadro ativo" src="img/postos/ipe-1.jpg" alt="Cobertura Shell, pista de abastecimento V-Power e totem na Av. Guadalupe — Auto Posto Ipê" width="1152" height="864" fetchpriority="high" data-posto="posto-auto-posto-ipe" data-bandeira="shell" data-nome="Auto Posto Ipê" data-local="Zona Sul, São José dos Campos">
+          <img class="filme-quadro" data-src="img/postos/gruta-1.jpg" alt="Cobertura Ipiranga, pista e conveniência ampm — Auto Posto da Gruta" width="1024" height="768" data-posto="posto-auto-posto-da-gruta" data-bandeira="ipiranga" data-nome="Auto Posto da Gruta" data-local="Zona Oeste, São José dos Campos">
+          <img class="filme-quadro" data-src="img/postos/hp-1.jpg" alt="Cobertura Petrobras, pista de abastecimento e Troca de Óleo — HP Comércio de Combustíveis" width="1024" height="768" data-posto="posto-hp-comercio-de-combustiveis" data-bandeira="petrobras" data-nome="HP Comércio de Combustíveis" data-local="Zona Sul, São José dos Campos">
+          <img class="filme-quadro" data-src="img/postos/cunhas-1.jpg" alt="Cobertura Ipiranga, pista de abastecimento e Troca de Óleo na Av. Guadalupe — Cunha’s Auto Posto" width="1024" height="768" data-posto="posto-cunha-s-auto-posto" data-bandeira="ipiranga" data-nome="Cunha’s Auto Posto" data-local="Zona Sul, São José dos Campos">
+          <img class="filme-quadro" data-src="img/postos/ipe-5.jpg" alt="Cobertura Shell, totem e centro de Troca de Óleo Shell Helix — Auto Posto Ipê" width="1152" height="864" data-posto="posto-auto-posto-ipe" data-bandeira="shell" data-nome="Auto Posto Ipê" data-local="Zona Sul, São José dos Campos">
+          <img class="filme-quadro" data-src="img/postos/hp-2.jpg" alt="Vista ampla do posto Petrobras e lava-rápido terceirizado — HP Comércio de Combustíveis" width="1024" height="768" data-posto="posto-hp-comercio-de-combustiveis" data-bandeira="petrobras" data-nome="HP Comércio de Combustíveis" data-local="Zona Sul, São José dos Campos">
+          <img class="filme-quadro" data-src="img/postos/gruta-2.jpg" alt="Troca de Óleo e Loja de Conveniência ampm — Auto Posto da Gruta" width="1024" height="768" data-posto="posto-auto-posto-da-gruta" data-bandeira="ipiranga" data-nome="Auto Posto da Gruta" data-local="Zona Oeste, São José dos Campos">
+          <img class="filme-quadro" data-src="img/postos/ipe-2.jpg" alt="Vista panorâmica da esquina da Av. Guadalupe com pista ampla — Auto Posto Ipê" width="1152" height="864" data-posto="posto-auto-posto-ipe" data-bandeira="shell" data-nome="Auto Posto Ipê" data-local="Zona Sul, São José dos Campos">
+          <img class="filme-quadro" data-src="img/postos/hp-3.jpg" alt="Pista de abastecimento Petrobras Grid e pátio — HP Comércio de Combustíveis" width="1024" height="768" data-posto="posto-hp-comercio-de-combustiveis" data-bandeira="petrobras" data-nome="HP Comércio de Combustíveis" data-local="Zona Sul, São José dos Campos">
+          <img class="filme-quadro" data-src="img/postos/cunhas-4.jpg" alt="Fachada ampla do Cunha’s Auto Posto na Av. Guadalupe, 660 — Ipiranga" width="1024" height="768" data-posto="posto-cunha-s-auto-posto" data-bandeira="ipiranga" data-nome="Cunha’s Auto Posto" data-local="Zona Sul, São José dos Campos">
         </div>
         <div class="filme-barras" id="filme-barras">
-          <button type="button" aria-label="Foto 1 de 5"><i></i></button>
-          <button type="button" aria-label="Foto 2 de 5"><i></i></button>
-          <button type="button" aria-label="Foto 3 de 5"><i></i></button>
-          <button type="button" aria-label="Foto 4 de 5"><i></i></button>
-          <button type="button" aria-label="Foto 5 de 5"><i></i></button>
+          <button type="button" aria-label="Foto 1 de 10"><i></i></button>
+          <button type="button" aria-label="Foto 2 de 10"><i></i></button>
+          <button type="button" aria-label="Foto 3 de 10"><i></i></button>
+          <button type="button" aria-label="Foto 4 de 10"><i></i></button>
+          <button type="button" aria-label="Foto 5 de 10"><i></i></button>
+          <button type="button" aria-label="Foto 6 de 10"><i></i></button>
+          <button type="button" aria-label="Foto 7 de 10"><i></i></button>
+          <button type="button" aria-label="Foto 8 de 10"><i></i></button>
+          <button type="button" aria-label="Foto 9 de 10"><i></i></button>
+          <button type="button" aria-label="Foto 10 de 10"><i></i></button>
         </div>
         <div class="filme-rodape">
           <button class="filme-posto" type="button" id="filme-posto">
-            <svg aria-hidden="true"><use href="#logo-petrobras"/></svg>
-            <span><strong>Auto Posto Putim</strong><small>Zona Leste, São José dos Campos</small></span>
+            <svg aria-hidden="true"><use href="#logo-shell"/></svg>
+            <span><strong>Auto Posto Ipê</strong><small>Zona Sul, São José dos Campos</small></span>
             <svg class="filme-seta" aria-hidden="true"><use href="#icone-abrir"/></svg>
           </button>
           <button class="filme-pausa" type="button" id="filme-pausa" aria-label="Pausar as fotos">
@@ -1920,13 +1926,17 @@ html:has(.detalhe[open]) { overflow: hidden; }
     var quadros = Array.prototype.slice.call(filme.querySelectorAll('.filme-quadro'));
     var barras = Array.prototype.slice.call(filme.querySelectorAll('.filme-barras button'));
     var pausa = document.getElementById('filme-pausa');
+    var botaoPosto = document.getElementById('filme-posto');
+    var logoPosto = botaoPosto && botaoPosto.querySelector('svg use');
+    var nomePosto = botaoPosto && botaoPosto.querySelector('strong');
+    var localPosto = botaoPosto && botaoPosto.querySelector('small');
     var atual = 0;
     var semMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    // As fotos 2 a 5 só começam a baixar depois que a página abriu, para não disputar com a primeira.
+    // As fotos 2 a 10 só começam a baixar depois que a página abriu, para não disputar com a primeira.
     function carregarResto() {
       var celular = window.matchMedia('(max-width: 900px)').matches;
       quadros.forEach(function (q) {
-        if (q.dataset.src) { q.src = celular ? q.dataset.src.replace('.jpg', '-600.jpg') : q.dataset.src; q.removeAttribute('data-src'); }
+        if (q.dataset.src) { q.src = (celular && q.dataset.srcMobile) ? q.dataset.srcMobile : q.dataset.src; q.removeAttribute('data-src'); }
       });
     }
     if (document.readyState === 'complete') carregarResto(); else window.addEventListener('load', carregarResto);
@@ -1940,9 +1950,15 @@ html:has(.detalhe[open]) { overflow: hidden; }
         antigo.classList.remove('ativo');
         setTimeout(function () { antigo.style.transform = ''; }, 1300);
       }
-      quadros[atual].classList.remove('ativo');
-      void quadros[atual].offsetWidth; // reinicia a animação
-      quadros[atual].classList.add('ativo');
+      var quadroAtual = quadros[atual];
+      if (quadroAtual.dataset.src) { quadroAtual.src = quadroAtual.dataset.src; quadroAtual.removeAttribute('data-src'); }
+      quadroAtual.classList.remove('ativo');
+      void quadroAtual.offsetWidth; // reinicia a animação
+      quadroAtual.classList.add('ativo');
+      if (quadroAtual.dataset.posto) filme.dataset.posto = quadroAtual.dataset.posto;
+      if (logoPosto && quadroAtual.dataset.bandeira) logoPosto.setAttribute('href', '#logo-' + quadroAtual.dataset.bandeira);
+      if (nomePosto && quadroAtual.dataset.nome) nomePosto.textContent = quadroAtual.dataset.nome;
+      if (localPosto && quadroAtual.dataset.local) localPosto.textContent = quadroAtual.dataset.local;
       barras.forEach(function (b, i) {
         b.classList.toggle('feita', i < atual);
         b.classList.remove('atual');
