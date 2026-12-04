@@ -50,7 +50,7 @@
     {"@type": "GasStation", "name": "Auto Posto Santa Inês", "brand": {"@type": "Brand", "name": "Petrobras"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.170985, "longitude": -45.8004141}, "address": {"@type": "PostalAddress", "streetAddress": "Rua Rodolfo Mayer, 10 - Jardim Santa Inês II", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12248-181", "addressCountry": "BR"}},
     {"@type": "GasStation", "name": "Auto Posto Cajuru", "brand": {"@type": "Brand", "name": "Petrobras"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.1849351, "longitude": -45.8106073}, "address": {"@type": "PostalAddress", "streetAddress": "Estrada Dom José Antônio do Couto, 2780 - Campos de São José", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12226-551", "addressCountry": "BR"}},
     {"@type": "GasStation", "name": "Auto Posto Putim", "brand": {"@type": "Brand", "name": "Petrobras"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "image": "img/postos/putim-1.jpg", "geo": {"@type": "GeoCoordinates", "latitude": -23.2471069, "longitude": -45.8282608}, "address": {"@type": "PostalAddress", "streetAddress": "Av. João Rodolfo Castelli, 1220 - Putim", "addressLocality": "São José dos Campos", "addressRegion": "SP", "postalCode": "12228-000", "addressCountry": "BR"}},
-    {"@type": "GasStation", "name": "Auto Posto Jd. São Paulo II", "brand": {"@type": "Brand", "name": "Shell"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.3133621, "longitude": -45.9849949}, "address": {"@type": "PostalAddress", "streetAddress": "Av. Maria Augusta Fagundes Gomes, 61 - Residencial São Paulo", "addressLocality": "Jacareí", "addressRegion": "SP", "postalCode": "12322-300", "addressCountry": "BR"}},
+    {"@type": "GasStation", "name": "Auto Posto Jd. São Paulo II", "brand": {"@type": "Brand", "name": "Shell"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "image": "img/postos/jacarei-1.jpg", "geo": {"@type": "GeoCoordinates", "latitude": -23.3133621, "longitude": -45.9849949}, "address": {"@type": "PostalAddress", "streetAddress": "Av. Maria Augusta Fagundes Gomes, 61 - Residencial São Paulo", "addressLocality": "Jacareí", "addressRegion": "SP", "postalCode": "12322-300", "addressCountry": "BR"}},
     {"@type": "GasStation", "name": "Centro Automotivo Barreiro", "brand": {"@type": "Brand", "name": "Shell"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.0535522, "longitude": -45.5774649}, "address": {"@type": "PostalAddress", "streetAddress": "Estrada do Barreiro, 1972 - São Gonçalo", "addressLocality": "Taubaté", "addressRegion": "SP", "postalCode": "12092-000", "addressCountry": "BR"}},
     {"@type": "GasStation", "name": "Auto Posto Avenida Brasil", "brand": {"@type": "Brand", "name": "Petrobras"}, "parentOrganization": {"@id": "#rede"}, "telephone": "+55-12-97409-6149", "geo": {"@type": "GeoCoordinates", "latitude": -23.1042147, "longitude": -45.7104666}, "address": {"@type": "PostalAddress", "streetAddress": "Av. Brasil, 352 - Vila Antônio Augusto Luiz", "addressLocality": "Caçapava", "addressRegion": "SP", "postalCode": "12287-020", "addressCountry": "BR"}}
   ]
@@ -1159,6 +1159,21 @@ html:has(.detalhe[open]) { overflow: hidden; }
     <rect x="7" y="12.5" width="4.5" height="4" rx="0.6" fill="#121315"/>
     <rect x="13" y="12.5" width="3.8" height="7" rx="0.5" fill="#121315"/>
   </symbol>
+  <symbol id="ico-lavanderia" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#121315"/>
+    <rect x="5.5" y="4.8" width="13" height="14.4" rx="1.8" fill="#FFD000"/>
+    <rect x="7" y="6.2" width="4.2" height="1.4" rx="0.6" fill="#121315"/>
+    <circle cx="14.6" cy="6.9" r="0.8" fill="#121315"/>
+    <circle cx="16.7" cy="6.9" r="0.8" fill="#121315"/>
+    <circle cx="12" cy="13.5" r="4" fill="#121315"/>
+    <path d="M9.3 13.7c1-.9 1.8-.9 2.7 0s1.7.9 2.7 0a2.8 2.8 0 0 1-5.4 0z" fill="#FFD000"/>
+  </symbol>
+  <symbol id="ico-padaria" viewBox="0 0 24 24">
+    <rect x="2" y="2" width="20" height="20" rx="5" fill="#121315"/>
+    <path d="M5 13.8C5 10.1 8.1 7.5 12 7.5s7 2.6 7 6.3c0 1.8-1.3 3.2-3 3.2H8c-1.7 0-3-1.4-3-3.2z" fill="#FFD000"/>
+    <path d="M8.5 9.8l1.6 2.8M11.6 9.1l1.6 3.2M14.7 9.9l1.2 2.4" stroke="#121315" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M7.5 17.8h9" stroke="#FFD000" stroke-width="1.4" stroke-linecap="round"/>
+  </symbol>
   <symbol id="ico-calibrador" viewBox="0 0 24 24">
     <rect x="2" y="2" width="20" height="20" rx="5" fill="#121315"/>
     <circle cx="12" cy="12" r="6.8" fill="#FFD000"/>
@@ -1311,8 +1326,10 @@ html:has(.detalhe[open]) { overflow: hidden; }
           <span class="chips-grupo">Conferir o que tem no posto (Serviços e Combustíveis)</span>
           <button class="chip" type="button" data-servico="todos" aria-pressed="true">Todos (15)</button>
           <button class="chip" type="button" data-servico="troca-oleo" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-troca-oleo"/></svg>Troca de Óleo</button>
-          <button class="chip" type="button" data-servico="lavagem" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-lavagem"/></svg>Lavagem (Terceirizada)</button>
+          <button class="chip" type="button" data-servico="lavagem" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-lavagem"/></svg>Lavagem / Lava Rápido</button>
           <button class="chip" type="button" data-servico="conveniencia" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-conveniencia"/></svg>Conveniência (Gruta)</button>
+          <button class="chip" type="button" data-servico="lavanderia" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-lavanderia"/></svg>Lavanderia de Autoatendimento</button>
+          <button class="chip" type="button" data-servico="padaria" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-padaria"/></svg>Padaria</button>
           <button class="chip" type="button" data-servico="calibrador" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-calibrador"/></svg>Calibrador de Pneu</button>
           <button class="chip" type="button" data-servico="diesel" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-diesel"/></svg>Diesel S10 e S500</button>
           <button class="chip" type="button" data-servico="v-power" aria-pressed="false"><svg class="ico-chip" aria-hidden="true"><use href="#ico-aditivada"/></svg>Shell V-Power</button>
@@ -1463,9 +1480,10 @@ html:has(.detalhe[open]) { overflow: hidden; }
           <div class="rotas"></div>
         </li>
         <li class="posto" data-zona="jacarei" data-bandeira="shell" data-lat="-23.3133621" data-lng="-45.9849949" data-q="Av. Maria Augusta Fagundes Gomes, 61, Jacareí - SP, 12322-300"
-            data-aditivada="V-Power" data-conveniencia="nao" data-lavagem="nao" data-troca-oleo="sim" data-calibrador="sim" data-diesel="S10 e S500" data-24h="nao"
+            data-aditivada="V-Power" data-conveniencia="nao" data-lavagem="sim" data-lavagem-rotulo="Lava Rápido" data-lavanderia="sim" data-padaria="sim" data-troca-oleo="sim" data-calibrador="sim" data-diesel="S10 e S500" data-24h="nao"
             data-horario="Seg a Sáb 06h00 às 22h00 | Dom 06h00 às 19h00"
-            data-descricao="Unidade Jacareí com bandeira Shell: Gasolina Comum e V-Power, Diesel S10 e S500, Troca de Óleo e Calibrador de Pneu.">
+            data-descricao="Unidade Jacareí com bandeira Shell: Gasolina Comum e V-Power, Diesel S10 e S500, Troca de Óleo, Calibrador de Pneu, Lava Rápido, Lavanderia de Autoatendimento e Padaria."
+            data-fotos="img/postos/jacarei-1.jpg|Fachada ampla, cobertura Shell, totem e área comercial em Jacareí|img/postos/jacarei-2.jpg|Pista de abastecimento Shell, pátio amplo e box de Troca de Óleo|img/postos/jacarei-3.jpg|Totem Shell, Lava Rápido e galeria comercial do Auto Posto Jd. São Paulo II|img/postos/jacarei-4.jpg|Cobertura Shell e pistas de abastecimento com amplo acesso">
           <div class="posto-topo"><svg class="bandeira" role="img" aria-label="Bandeira Shell"><title>Shell</title><use href="#logo-shell"/></svg><span class="zona">Jacareí</span></div>
           <h3>Auto Posto Jd. São Paulo II</h3>
           <p class="endereco">Av. Maria Augusta Fagundes Gomes, 61 – Res. São Paulo</p>
@@ -2008,6 +2026,9 @@ html:has(.detalhe[open]) { overflow: hidden; }
     var classeAdit = band === 'shell' ? 'aditivada-shell' : band === 'ipiranga' ? 'aditivada-ipiranga' : 'aditivada-petrobras';
     var temConv = li.dataset.conveniencia === 'sim';
     var temLav = li.dataset.lavagem === 'sim';
+    var rotuloLav = li.dataset.lavagemRotulo || 'Lavagem (Terceirizada)';
+    var temLavanderia = li.dataset.lavanderia === 'sim';
+    var temPadaria = li.dataset.padaria === 'sim';
     var temOleo = li.dataset.trocaOleo === 'sim';
     var temCalib = li.dataset.calibrador === 'sim';
     var horario = li.dataset.horario || 'Seg a Sáb 06h00 às 22h00 | Dom 06h00 às 19h00';
@@ -2032,7 +2053,9 @@ html:has(.detalhe[open]) { overflow: hidden; }
       '<div class="posto-tags">' +
         (temOleo ? '<span class="posto-tag ok">' + ico('ico-troca-oleo') + 'Troca de Óleo' + seloOk + '</span>' : '<span class="posto-tag nao">' + ico('ico-troca-oleo') + 'Troca de Óleo' + seloNao + '</span>') +
         (temCalib ? '<span class="posto-tag ok">' + ico('ico-calibrador') + 'Calibrador' + seloOk + '</span>' : '<span class="posto-tag nao">' + ico('ico-calibrador') + 'Calibrador' + seloNao + '</span>') +
-        (temLav ? '<span class="posto-tag ok">' + ico('ico-lavagem') + 'Lavagem (Terceirizada)' + seloOk + '</span>' : '<span class="posto-tag nao">' + ico('ico-lavagem') + 'Lavagem' + seloNao + '</span>') +
+        (temLav ? '<span class="posto-tag ok">' + ico('ico-lavagem') + rotuloLav + seloOk + '</span>' : '<span class="posto-tag nao">' + ico('ico-lavagem') + 'Lavagem' + seloNao + '</span>') +
+        (temLavanderia ? '<span class="posto-tag destaque-gruta">' + ico('ico-lavanderia') + 'Lavanderia de Autoatendimento' + seloOk + '</span>' : '') +
+        (temPadaria ? '<span class="posto-tag destaque-gruta">' + ico('ico-padaria') + 'Padaria' + seloOk + '</span>' : '') +
         (temConv ? '<span class="posto-tag destaque-gruta">' + ico('ico-conveniencia') + 'Conveniência (Gruta)' + seloOk + '</span>' : '<span class="posto-tag nao">' + ico('ico-conveniencia') + 'Conveniência' + seloNao + '</span>') +
       '</div>' +
       '<div class="posto-horario">' + ico('ico-relogio') + '<span>Horário: <strong>' + horario + '</strong></span>' + (eh24h ? '<span class="selo-24h">24 HORAS</span>' : '') + '</div>';
@@ -2121,6 +2144,9 @@ html:has(.detalhe[open]) { overflow: hidden; }
       var aditM = li.dataset.aditivada || 'Aditivada';
       var temConvM = li.dataset.conveniencia === 'sim';
       var temLavM = li.dataset.lavagem === 'sim';
+      var rotuloLavM = li.dataset.lavagemRotulo || 'Lavagem Terceirizada';
+      var temLavanderiaM = li.dataset.lavanderia === 'sim';
+      var temPadariaM = li.dataset.padaria === 'sim';
       var temOleoM = li.dataset.trocaOleo === 'sim';
       var temCalibM = li.dataset.calibrador === 'sim';
       var horM = li.dataset.horario || 'Seg a Sáb 06h00 às 22h00 | Dom 06h00 às 19h00';
@@ -2138,7 +2164,9 @@ html:has(.detalhe[open]) { overflow: hidden; }
           '<div class="detalhe-item-card"><span>' + icoM('ico-diesel') + 'Diesel S500</span><span class="posto-tag ok">Disponível' + okM + '</span></div>' +
           '<div class="detalhe-item-card"><span>' + icoM('ico-troca-oleo') + 'Troca de Óleo</span>' + (temOleoM ? '<span class="posto-tag ok">Possui' + okM + '</span>' : '<span class="posto-tag nao">Não possui' + naoM + '</span>') + '</div>' +
           '<div class="detalhe-item-card"><span>' + icoM('ico-calibrador') + 'Calibrador de Pneu</span>' + (temCalibM ? '<span class="posto-tag ok">Possui' + okM + '</span>' : '<span class="posto-tag nao">Não possui' + naoM + '</span>') + '</div>' +
-          '<div class="detalhe-item-card"><span>' + icoM('ico-lavagem') + 'Lavagem Terceirizada</span>' + (temLavM ? '<span class="posto-tag ok">Possui' + okM + '</span>' : '<span class="posto-tag nao">Não possui' + naoM + '</span>') + '</div>' +
+          '<div class="detalhe-item-card"><span>' + icoM('ico-lavagem') + rotuloLavM + '</span>' + (temLavM ? '<span class="posto-tag ok">Possui' + okM + '</span>' : '<span class="posto-tag nao">Não possui' + naoM + '</span>') + '</div>' +
+          (temLavanderiaM ? '<div class="detalhe-item-card"><span>' + icoM('ico-lavanderia') + 'Lavanderia de Autoatendimento</span><span class="posto-tag destaque-gruta">Disponível' + okM + '</span></div>' : '') +
+          (temPadariaM ? '<div class="detalhe-item-card"><span>' + icoM('ico-padaria') + 'Padaria</span><span class="posto-tag destaque-gruta">Disponível' + okM + '</span></div>' : '') +
           '<div class="detalhe-item-card"><span>' + icoM('ico-conveniencia') + 'Loja de Conveniência</span>' + (temConvM ? '<span class="posto-tag destaque-gruta">Exclusivo Gruta' + okM + '</span>' : '<span class="posto-tag nao">Não possui' + naoM + '</span>') + '</div>' +
         '</div>';
     }
@@ -2242,6 +2270,8 @@ html:has(.detalhe[open]) { overflow: hidden; }
     if (s === 'troca-oleo') return li.dataset.trocaOleo === 'sim';
     if (s === 'lavagem') return li.dataset.lavagem === 'sim';
     if (s === 'conveniencia') return li.dataset.conveniencia === 'sim';
+    if (s === 'lavanderia') return li.dataset.lavanderia === 'sim';
+    if (s === 'padaria') return li.dataset.padaria === 'sim';
     if (s === 'calibrador') return li.dataset.calibrador === 'sim';
     if (s === 'diesel') return !!li.dataset.diesel;
     if (s === 'v-power') return normalizar(li.dataset.aditivada || '') === 'v-power';
